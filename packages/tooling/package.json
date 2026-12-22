@@ -1,0 +1,17 @@
+{
+  "name": "@saokt/tooling",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./eslint": "./eslint.mjs",
+    "./tsconfig": "./tsconfig.json"
+  },
+  "dependencies": {
+    "eslint-config-next": "16.5.3"
+  },
+  "peerDependencies": {
+    "eslint": "^9.0.0",
+    "typescript": ">=4.8.4 <6.1.0"
+  }
+}
